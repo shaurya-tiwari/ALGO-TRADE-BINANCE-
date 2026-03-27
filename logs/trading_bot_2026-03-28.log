@@ -1,0 +1,67 @@
+2026-03-28 00:01:21,960 - INFO - === Application Started ===
+2026-03-28 00:01:21,960 - INFO - Received user request from CLI.
+2026-03-28 00:01:21,960 - INFO - Connecting to Binance Futures Testnet...
+2026-03-28 00:01:23,035 - INFO - Successfully connected to Binance Futures Testnet.
+2026-03-28 00:01:23,035 - INFO - Processing order: BUY MARKET for 0.001 BTCUSDT
+2026-03-28 00:01:23,036 - INFO - Preparing to place a BUY MARKET order for 0.001 of BTCUSDT.
+2026-03-28 00:01:23,036 - INFO - Sending request to Binance API with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-03-28 00:01:24,037 - CRITICAL - Application aborted due to a critical error.
+2026-03-28 00:01:28,851 - INFO - === Application Started ===
+2026-03-28 00:01:28,851 - INFO - Received user request from CLI.
+2026-03-28 00:01:28,851 - INFO - Connecting to Binance Futures Testnet...
+2026-03-28 00:01:29,489 - INFO - Successfully connected to Binance Futures Testnet.
+2026-03-28 00:01:29,489 - INFO - Processing order: SELL LIMIT for 0.001 BTCUSDT
+2026-03-28 00:01:29,489 - INFO - Preparing to place a SELL LIMIT order for 0.001 of BTCUSDT.
+2026-03-28 00:01:29,489 - INFO - Target limit price set to: 95000.0
+2026-03-28 00:01:29,490 - INFO - Sending request to Binance API with params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 95000.0, 'timeInForce': 'GTC'}
+2026-03-28 00:01:29,815 - CRITICAL - Application aborted due to a critical error.
+2026-03-28 00:05:48,906 - INFO - === Application Started ===
+2026-03-28 00:05:48,906 - INFO - Received user request from CLI.
+2026-03-28 00:05:48,906 - INFO - Connecting to Binance Futures Testnet...
+2026-03-28 00:05:49,654 - INFO - Successfully connected to Binance Futures Testnet.
+2026-03-28 00:05:49,654 - INFO - Processing order: BUY MARKET for 0.001 BTCUSDT
+2026-03-28 00:05:49,654 - INFO - Preparing to place a BUY MARKET order for 0.001 of BTCUSDT.
+2026-03-28 00:05:49,654 - INFO - Sending request to Binance API with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-03-28 00:05:50,233 - CRITICAL - Application aborted due to a critical error.
+2026-03-28 00:06:09,185 - INFO - === Application Started ===
+2026-03-28 00:06:09,186 - INFO - Received user request from CLI.
+2026-03-28 00:06:09,186 - INFO - Connecting to Binance Futures Testnet...
+2026-03-28 00:06:09,555 - INFO - Successfully connected to Binance Futures Testnet.
+2026-03-28 00:06:09,555 - INFO - Processing order: SELL LIMIT for 0.001 BTCUSDT
+2026-03-28 00:06:09,555 - INFO - Preparing to place a SELL LIMIT order for 0.001 of BTCUSDT.
+2026-03-28 00:06:09,555 - INFO - Target limit price set to: 95000.0
+2026-03-28 00:06:09,555 - INFO - Sending request to Binance API with params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 95000.0, 'timeInForce': 'GTC'}
+2026-03-28 00:06:09,997 - CRITICAL - Application aborted due to a critical error.
+2026-03-28 00:17:23,578 - INFO - === Application Started ===
+2026-03-28 00:17:23,578 - INFO - Received user request from CLI.
+2026-03-28 00:17:23,578 - INFO - Connecting to Binance Futures Testnet...
+2026-03-28 00:17:24,342 - INFO - Successfully connected to Binance Futures Testnet.
+2026-03-28 00:17:24,343 - INFO - Processing order: BUY MARKET for 0.005 BTCUSDT
+2026-03-28 00:17:24,343 - INFO - Preparing to place a BUY MARKET order for 0.005 of BTCUSDT.
+2026-03-28 00:17:24,343 - INFO - Sending request to Binance API with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.005}
+2026-03-28 00:17:24,711 - INFO - ✅ SUCCESS: Order placed successfully!
+2026-03-28 00:17:24,711 - INFO - --------- Order Details ---------
+2026-03-28 00:17:24,712 - INFO - Order ID:      12999917018
+2026-03-28 00:17:24,712 - INFO - Status:        NEW
+2026-03-28 00:17:24,712 - INFO - Symbol:        BTCUSDT
+2026-03-28 00:17:24,712 - INFO - Executed Qty:  0.000
+2026-03-28 00:17:24,712 - INFO - Average Price: N/A (Order not fully filled yet)
+2026-03-28 00:17:24,712 - INFO - ---------------------------------
+2026-03-28 00:17:24,712 - INFO - === Application Finished ===
+2026-03-28 00:17:32,178 - INFO - === Application Started ===
+2026-03-28 00:17:32,178 - INFO - Received user request from CLI.
+2026-03-28 00:17:32,178 - INFO - Connecting to Binance Futures Testnet...
+2026-03-28 00:17:32,957 - INFO - Successfully connected to Binance Futures Testnet.
+2026-03-28 00:17:32,957 - INFO - Processing order: SELL LIMIT for 0.005 BTCUSDT
+2026-03-28 00:17:32,957 - INFO - Preparing to place a SELL LIMIT order for 0.005 of BTCUSDT.
+2026-03-28 00:17:32,958 - INFO - Target limit price set to: 95000.0
+2026-03-28 00:17:32,958 - INFO - Sending request to Binance API with params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.005, 'price': 95000.0, 'timeInForce': 'GTC'}
+2026-03-28 00:17:33,338 - INFO - ✅ SUCCESS: Order placed successfully!
+2026-03-28 00:17:33,339 - INFO - --------- Order Details ---------
+2026-03-28 00:17:33,339 - INFO - Order ID:      12999917425
+2026-03-28 00:17:33,339 - INFO - Status:        NEW
+2026-03-28 00:17:33,339 - INFO - Symbol:        BTCUSDT
+2026-03-28 00:17:33,339 - INFO - Executed Qty:  0.000
+2026-03-28 00:17:33,339 - INFO - Average Price: N/A (Order not fully filled yet)
+2026-03-28 00:17:33,341 - INFO - ---------------------------------
+2026-03-28 00:17:33,341 - INFO - === Application Finished ===
